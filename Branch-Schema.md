@@ -1,5 +1,3 @@
-# Branch Schema
-
 99% of development should take place in purpose-created branches specific to a single problem. 
 Names of the branches should follow a pattern:
 ```
