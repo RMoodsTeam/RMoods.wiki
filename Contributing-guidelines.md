@@ -2,6 +2,8 @@
 
 # Repository tree structure
 
+Sometime in the development process, we are going to host our application on a remote server.
+
 Our repository tree shall conform to the following patterns:
 ## No deployment
 1. `main` branch contains the stable version of the code.
