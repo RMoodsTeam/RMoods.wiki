@@ -25,7 +25,8 @@ Because of this, we'll introduce a new branch: `dev`. It's a branch meant for me
 
 1. NEVER interact with the `main` branch. All activity besides updating the remote deployment include `dev`.
 
-## Common rules
-1. Do NOT contribute directly to `main` or `dev`.
-2. If there's a `dev` branch, NEVER interact with `main`.
-3. 
+# General contributing rules
+1. Do NOT contribute directly to `main` or `dev`. Use pull requests.
+2. NEVER merge your own pull requests.
+3. ALWAYS read the changes you're approving.
+4. Do NOT accept pull requests that fail CI.
