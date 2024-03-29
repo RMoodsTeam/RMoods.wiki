@@ -5,6 +5,8 @@ Defines the web interface of XMoods.
 * Next.js
 * Tailwind CSS
 * TypeScript
+* Jest
+* JSDoc
 ## Backend
 API that generates analyitcs for the user.
 ### Technologies
