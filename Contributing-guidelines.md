@@ -1,5 +1,3 @@
-
-
 # Repository tree structure
 
 Sometime in the development process, we are going to host our application on a remote server.
@@ -7,7 +5,7 @@ Sometime in the development process, we are going to host our application on a r
 Our repository tree shall conform to the following patterns:
 ## No deployment
 1. `main` branch contains the stable version of the code.
-2. Developer branches are created from `main`, following the naming schema described above.
+2. Developer branches are created from `main`, following the naming schema described at the bottom of this page.
 3. When work is done, the changes are merged into `main`
 
 ## Active deployment
