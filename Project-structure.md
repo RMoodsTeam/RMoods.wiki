@@ -8,7 +8,7 @@ Defines the web interface of XMoods.
 * Jest
 * JSDoc
 ## Backend
-API that generates analyitcs for the user.
+API that generates reports for the user.
 ### Technologies
 * Rust
 * Actix-web
