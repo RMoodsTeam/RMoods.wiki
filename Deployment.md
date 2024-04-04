@@ -6,7 +6,7 @@ The `xmoods.net` domain was purchased on Namecheap for $12.96/yr.
 
 # Platform
 We use [DigitalOcean](https://digitalocean.com) to host our remote server.
-It's a 1vCPU, 1GB RAM, 25GB disk machine.
+It's a 1vCPU, 1GB RAM, 25GB disk machine running Debian.
 
 # Server Configuration
 Our server uses Nginx to route requests to appropriate applications.
