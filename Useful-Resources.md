@@ -1,2 +1,16 @@
 This page is dedicated to collecting useful information that might help us complete the project. Treat is as a place where someone with no knowledge of the technologies we use would go to learn about them.
 
+# Frontend
+
+# Backend
+### Rust Language
+* [Rust Book](https://doc.rust-lang.org/book/) - Basic/Intermediate Rust course
+* [Cargo Book](https://doc.rust-lang.org/cargo/index.html) - Build system course
+### Web
+* [Tokio](https://tokio.rs/tokio/tutorial) - Our async runtime
+* [Actix](https://actix.rs/docs/) - Web framework
+### Database
+* [sqlx](https://github.com/launchbadge/sqlx) - Rust SQL Toolkit
+* [MySQL](https://dev.mysql.com/doc/mysql-tutorial-excerpt/8.0/en/) - Database
+
+# NLP
