@@ -8,9 +8,13 @@ This page is dedicated to collecting useful information that might help us compl
 * [Cargo Book](https://doc.rust-lang.org/cargo/index.html) - Build system course
 ### Web
 * [Tokio](https://tokio.rs/tokio/tutorial) - Our async runtime
-* [Actix](https://actix.rs/docs/) - Web framework
+* [Axum](https://docs.rs/axum/latest/axum/) - Web framework
 ### Database
 * [sqlx](https://github.com/launchbadge/sqlx) - Rust SQL Toolkit
 * [MySQL](https://dev.mysql.com/doc/mysql-tutorial-excerpt/8.0/en/) - Database
 
 # NLP
+
+# JWT Authorization
+[WebDev Simplified on JWT](https://www.youtube.com/watch?v=7Q17ubqLfaM)
+[JWT in Axum](https://www.youtube.com/watch?v=NVTO9ebBask)
