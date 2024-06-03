@@ -16,5 +16,6 @@ This page is dedicated to collecting useful information that might help us compl
 # NLP
 
 # JWT Authorization
+* [JWT official site](https://jwt.io/)
 * [WebDev Simplified on JWT](https://www.youtube.com/watch?v=7Q17ubqLfaM)
 * [JWT in Axum](https://www.youtube.com/watch?v=NVTO9ebBask)
