@@ -15,6 +15,10 @@ This page is dedicated to collecting useful information that might help us compl
 
 # NLP
 
+# Deployment
+### Docker
+[Get Started With Docker](https://youtu.be/iqqDU2crIEQ?si=a4dVT5shjhSNb4HI)
+
 # JWT Authorization
 * [JWT official site](https://jwt.io/)
 * [WebDev Simplified on JWT](https://www.youtube.com/watch?v=7Q17ubqLfaM)
