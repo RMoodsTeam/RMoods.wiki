@@ -8,7 +8,8 @@
 6. Szacowanie preferencji politycznych
    * Tylko USA - Demokraci/Republikanie
 7. Wykrywanie mowy nienawiści
-8. Wykrywanie rosyjskich botów/trolli
+8. Wykrywanie clickbaitu
+9. Wykrywanie rosyjskich botów/trolli
 --------
 Wszystkie funkcjonalności mogą być aplikowane do dowolnych danych:
 * Posty użytkownika
