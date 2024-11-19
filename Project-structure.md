@@ -2,19 +2,17 @@ XMoods has three distinct modules. They reside in a single repository, but any k
 ## Frontend
 Defines the web interface of XMoods. 
 ### Technologies
-* Next.js
-* Tailwind CSS
-* TypeScript
-* Jest
-* JSDoc
+* React Router
+* Mantine UI
+* React Query
 ## Backend
 API that generates reports for the user.
 ### Technologies
 * Rust
-* Actix-web
+* axum
 * MySQL
 ## NLP
 AI models for analysing text.
 ### Technologies
 * Python
-* Scikit Learn
+* HuggingFace
