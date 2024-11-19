@@ -1,6 +1,6 @@
 XMoods has three distinct modules. They reside in a single repository, but any kind of coupling between them that isn't explicitly documented and absolutely needed is forbidden.
 ## Frontend
-Defines the web interface of XMoods. 
+Defines the web interface of RMoods. 
 ### Technologies
 * React Router
 * Mantine UI
