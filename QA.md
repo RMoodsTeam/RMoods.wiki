@@ -1,3 +1,6 @@
+## Methodology
+TODO: How? When? What?
+
 ## E2E Test Plan
 
 |No. | Test Case | How? | Technology | Status |
