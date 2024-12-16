@@ -11,7 +11,7 @@
 |7.| Login Redirect | Check if a user that's not logged in is redirected to `/login` when attempting to access the Dashboard | Cypress |❌|
 |8.| Sidebar Links | Check if all links on the sidebar point to a valid URL | Cypress |❌|
 |9.| Report Form Submission | Submit the report form, check return value | Cypress + Percy |❌|
-|10.| Page Titles | For all pages with a page.tsx, check if their HTML title matches |❌|
+|10.| Page Titles | For all pages with a page.tsx, check if their HTML title matches | Cypress |❌|
 |11.| Lookup user |
 |12.| Lookup report |
 |13.| Delete report |
