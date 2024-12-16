@@ -2,15 +2,17 @@ XMoods has three distinct modules. They reside in a single repository, but any k
 ## Frontend
 Defines the web interface of RMoods. 
 ### Technologies
-* React Router
-* Mantine UI
-* React Query
+* [TypeScript](https://www.typescriptlang.org/)
+* [React](https://react.dev/)
+* [React Router](https://reactrouter.com/)
+* [Mantine UI](https://mantine.dev/)
+* [TanStack Query](https://tanstack.com/query/latest)
 ## Backend
 API that generates reports for the user.
 ### Technologies
-* Rust
-* axum
-* MySQL
+* [Rust](https://www.rust-lang.org/)
+* [axum](https://github.com/tokio-rs/axum)
+* [PostgreSQL](https://www.postgresql.org/)
 ## NLP
 AI models for analysing text.
 ### Technologies
