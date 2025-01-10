@@ -21,3 +21,6 @@ TODO: How? When? What?
 |14.| Edit report |
 |15.| Mobile sidebar drawer | Check if the sidebar drawer behaves as expected | Cypress |❌|
 |16.| 
+
+## Percy link
+[RMoods dashboard | Percy](https://percy.io/3d5b52e5/web/RMoods)
